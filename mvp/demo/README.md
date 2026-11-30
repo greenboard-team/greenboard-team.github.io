@@ -1,6 +1,6 @@
-# Vídeo de la demo del MVP · happy path
+﻿# Vídeo de la demo del MVP · happy path
 
-**`demo-mvp-happy-path.mp4` — 2:00 (122 s) · 1280×720 · H.264 · sin audio.**
+**`demo-mvp-happy-path.mp4` — 2:03 (123 s) · 1280×720 · H.264 · sin audio.**
 
 ## Por qué dura 2 minutos
 
